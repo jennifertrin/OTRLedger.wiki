@@ -1,6 +1,8 @@
 OTR Ledger is a **decentralized finance platform for over-the-road fees related to freight hauling**. 
 
-During the freight transport process, drivers must account for additional over-the-road expenses and fees out-of-pocket that are often unfair and illegal. Currently, no platform exists that lends to over-the-road truck drivers who do not readily have access to banks and need fast, reliable service to continue the freight transport process, tracks transactions and identifies unusual fees between warehouses/shippers/receivers and truck drivers, and aggregates average costs to service trucks.
+During the freight transport process, drivers must account for additional over-the-road expenses and fees out-of-pocket that are often unfair and illegal. While on the road, transporting shipments outside of regular business hours, truck drivers do not have ready access to their banks. 
+
+Currently, no platform exists that lends to over-the-road truck drivers who need capital outside of regular business hours, reliable service to continue the freight transport process, tracks transactions and identifies unusual fees between warehouses/shippers/receivers and truck drivers publicly, and aggregates average costs to service trucks.
 
 A decentralized finance platform and ledger listing transactions allows for:
 
